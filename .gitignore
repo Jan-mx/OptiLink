@@ -1,0 +1,48 @@
+# .NET build and test artifacts
+[Bb]in/
+[Oo]bj/
+TestResults/
+artifacts/
+coverage/
+*.trx
+*.coverage
+*.nupkg
+*.snupkg
+
+# Machine-local editor state
+.vs/
+.idea/
+.vscode/
+.zcode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+Thumbs.db
+.DS_Store
+
+# Local secrets and workstation configuration
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+id_rsa*
+secrets.*
+credentials*.json
+*.local.json
+appsettings.Development.json
+
+# Instrument data, captures and diagnostic output
+logs/
+exports/
+captures/
+local-data/
+*.log
+*.pcap
+*.pcapng
+*.dmp
+*.csv
+!tests/fixtures/**/*.csv
